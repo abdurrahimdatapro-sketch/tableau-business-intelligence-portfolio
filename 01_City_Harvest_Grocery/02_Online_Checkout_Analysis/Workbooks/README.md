@@ -1,15 +1,15 @@
-# Tableau Workbooks – Online Checkout Analysis
+# Tableau Workbooks
 
-This folder contains the Tableau packaged workbook for the Online Checkout Analysis project.
+All Tableau visualizations for the four datasets in this portfolio are combined into one packaged workbook.
 
-## Workbook
+## Main Workbook
 
-**Online Checkout Analysis.twbx**
+**City Harvest Grocery Data.twbx**
 
-## Visualization
+Location: `../Workbooks/` under the main `01_City_Harvest_Grocery` project folder.
+
+## Online Checkout Visualization
 
 - Online Checkout Flow – Funnel Chart
 
-## Purpose
-
-The workbook contains the Tableau visualization used to analyze visitor progression through the online checkout process.
+The workbook contains the visualizations developed across the portfolio projects.
