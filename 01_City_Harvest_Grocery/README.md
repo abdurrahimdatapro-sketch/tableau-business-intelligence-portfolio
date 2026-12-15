@@ -18,6 +18,7 @@ Analyze revenue, profit, product categories, monthly trends, and business perfor
 - Cost of Goods vs. Total Revenue
 - Profit Waterfall by Category
 - Total Revenue and Units Sold Over Time
+- Additional Grocery Sales Analysis
 
 **Tableau Public:** [View City Harvest Grocery Dashboard](https://public.tableau.com/app/profile/abdur.rahim5381/viz/CityHarvestGroceryData/ProfitWaterfallbyCategory)
 
